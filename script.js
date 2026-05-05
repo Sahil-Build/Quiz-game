@@ -75,6 +75,8 @@ startButton.addEventListener("click", startQuiz);
 restartButton.addEventListener("click", restartQuiz);
 
 function startQuiz() {
+
+  quizQuestions.sort(() => Math.random() - 0.5);
   // reset vars
   currentQuestionIndex = 0;
   score = 0;
